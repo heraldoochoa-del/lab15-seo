@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https:///sitemap.xml
+Sitemap: Sitemap: https://lab15-seo-six-nu.vercel.app/sitemap.xml
